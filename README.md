@@ -64,8 +64,4 @@ Re-run `phase3_modeling.py` after installing so the saved model files match your
 
 Phase 1 also fetches country-level numbers (GDP growth, inflation, unemployment, Google Trends, sector performance). Each one is a single value copied onto every customer, so it cannot help tell customers apart. They are kept in `data/telco_cleaned.csv` for reference but excluded from the model. If the live APIs are unreachable, phase 1 reuses the values saved in `data/macro_signals.json`.
 
-## Known limitations
-
-- Static public dataset, so no true time-based validation and no real intervention data.
-- Predictions use customer attributes only (contract, charges, services). No usage or support-ticket history is available.
-- One train/test split; the metrics have no confidence intervals, and the gaps between the top models are within noise.
+live link https://prism---predictive-revenue-intelligence-signal-monitor-jevgfv9.streamlit.app/
